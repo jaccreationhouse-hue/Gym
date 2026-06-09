@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="IRONFORGE Gym — Transform your body and your life with elite trainers, modern equipment, and 24/7 access."
+    />
+    <title>IRONFORGE Gym — Transform Your Body, Transform Your Life</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="top">
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container nav-wrap">
+        <a href="#top" class="logo">
+          <span class="logo-mark">IF</span>
+          <span class="logo-text">IRON<span>FORGE</span></span>
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="hamburger">
+          <span></span><span></span><span></span>
+        </label>
+
+        <nav class="nav">
+          <ul>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <a href="#pricing" class="btn btn-primary nav-cta">Join Now</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Hero">
+      <div
+        class="hero-bg"
+        role="img"
+        aria-label="Athlete training with barbell"
+      ></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="eyebrow">⚡ Elite Strength &amp; Conditioning</span>
+        <h1>
+          Transform Your Body,<br /><span class="accent"
+            >Transform Your Life</span
+          >
+        </h1>
+        <p class="hero-sub">
+          Join the strongest community in the city. World-class coaches, premium
+          equipment, and programs engineered for real results — no excuses, no
+          shortcuts.
+        </p>
+        <div class="hero-ctas">
+          <a href="#pricing" class="btn btn-primary">Start Training →</a>
+          <a href="#services" class="btn btn-ghost">View Programs</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>4.9★</strong><span>2,300+ reviews</span></div>
+          <div><strong>24/7</strong><span>Open all hours</span></div>
+          <div><strong>50+</strong><span>Expert coaches</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container grid-2">
+        <div class="about-media">
+          <img
+            src="images/about.jpg"
+            alt="Interior of IRONFORGE gym with rows of premium equipment"
+            loading="lazy"
+          />
+          <div class="floating-badge">
+            <strong>10+</strong>
+            <span>Years building champions</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="eyebrow">About Us</span>
+          <h2>Why Choose <span class="accent">Our Gym</span></h2>
+          <p>
+            We're not a fitness chain — we're a forge. Every program, every
+            coach, and every machine is selected to push you further than you
+            thought possible. Come for the equipment, stay for the community.
+          </p>
+          <div class="stats">
+            <div class="stat-card">
+              <strong>10+</strong><span>Years Experience</span>
+            </div>
+            <div class="stat-card">
+              <strong>5000+</strong><span>Active Members</span>
+            </div>
+            <div class="stat-card">
+              <strong>50+</strong><span>Expert Trainers</span>
+            </div>
+            <div class="stat-card">
+              <strong>24/7</strong><span>Member Support</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section dark-band" id="services">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Our Services</span>
+          <h2>Programs Built to <span class="accent">Push Limits</span></h2>
+          <p>
+            From first-rep beginners to seasoned competitors — pick your path.
+          </p>
+        </header>
+        <div class="cards-grid">
+          <article class="glass-card">
+            <div class="icon-wrap">🏋️</div>
+            <h3>Personal Training</h3>
+            <p>
+              One-on-one coaching tailored to your goals, schedule, and body
+              type. Track measurable progress every week.
+            </p>
+          </article>
+          <article class="glass-card">
+            <div class="icon-wrap">🔥</div>
+            <h3>Weight Loss Programs</h3>
+            <p>
+              Science-backed fat-loss plans combining strength, conditioning,
+              and nutrition for sustainable results.
+            </p>
+          </article>
+          <article class="glass-card">
+            <div class="icon-wrap">💪</div>
+            <h3>Muscle Building</h3>
+            <p>
+              Hypertrophy-focused training cycles with progressive overload to
+              maximize lean mass and strength.
+            </p>
+          </article>
+          <article class="glass-card">
+            <div class="icon-wrap">🥗</div>
+            <h3>Nutrition Planning</h3>
+            <p>
+              Personalized meal plans and macro coaching designed by certified
+              sports nutritionists.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAINERS -->
+    <section class="section" id="trainers">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Meet The Team</span>
+          <h2>Coaches Who <span class="accent">Get Results</span></h2>
+          <p>
+            Certified, dedicated, relentless — meet the people in your corner.
+          </p>
+        </header>
+        <div class="trainers-grid">
+          <article class="trainer-card">
+            <div class="trainer-img">
+              <img
+                src="images/trainer1.jpg"
+                alt="Trainer Marcus Reed"
+                loading="lazy"
+              />
+            </div>
+            <div class="trainer-info">
+              <h3>Marcus Reed</h3>
+              <span>Strength &amp; Powerlifting</span>
+              <ul class="socials" aria-label="Marcus's socials">
+                <li><a href="#" aria-label="Instagram">IG</a></li>
+                <li><a href="#" aria-label="Twitter">X</a></li>
+                <li><a href="#" aria-label="YouTube">YT</a></li>
+              </ul>
+            </div>
+          </article>
+          <article class="trainer-card">
+            <div class="trainer-img">
+              <img
+                src="images/trainer2.jpg"
+                alt="Trainer Sofia Lane"
+                loading="lazy"
+              />
+            </div>
+            <div class="trainer-info">
+              <h3>Sofia Lane</h3>
+              <span>HIIT &amp; Conditioning</span>
+              <ul class="socials">
+                <li><a href="#" aria-label="Instagram">IG</a></li>
+                <li><a href="#" aria-label="Twitter">X</a></li>
+                <li><a href="#" aria-label="YouTube">YT</a></li>
+              </ul>
+            </div>
+          </article>
+          <article class="trainer-card">
+            <div class="trainer-img">
+              <img
+                src="images/trainer3.jpg"
+                alt="Trainer Jake Holt"
+                loading="lazy"
+              />
+            </div>
+            <div class="trainer-info">
+              <h3>Jake Holt</h3>
+              <span>CrossFit &amp; Olympic Lifts</span>
+              <ul class="socials">
+                <li><a href="#" aria-label="Instagram">IG</a></li>
+                <li><a href="#" aria-label="Twitter">X</a></li>
+                <li><a href="#" aria-label="YouTube">YT</a></li>
+              </ul>
+            </div>
+          </article>
+          <article class="trainer-card">
+            <div class="trainer-img">
+              <img
+                src="images/trainer4.jpg"
+                alt="Trainer Mia Cole"
+                loading="lazy"
+              />
+            </div>
+            <div class="trainer-info">
+              <h3>Mia Cole</h3>
+              <span>Mobility &amp; Recovery</span>
+              <ul class="socials">
+                <li><a href="#" aria-label="Instagram">IG</a></li>
+                <li><a href="#" aria-label="Twitter">X</a></li>
+                <li><a href="#" aria-label="YouTube">YT</a></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section dark-band" id="pricing">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Membership Plans</span>
+          <h2>Pick Your <span class="accent">Power Level</span></h2>
+          <p>Simple, transparent pricing. Cancel anytime.</p>
+        </header>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Basic</h3>
+            <div class="price">
+              <span class="currency">₹</span>29<span class="per">/mo</span>
+            </div>
+            <ul class="features">
+              <li>Full gym access (6am–10pm)</li>
+              <li>Locker room &amp; showers</li>
+              <li>2 group classes / week</li>
+              <li>Mobile app workouts</li>
+            </ul>
+            <a href="#contact" class="btn btn-ghost">Join Basic</a>
+          </article>
+          <article class="price-card featured">
+            <span class="ribbon">Most Popular</span>
+            <h3>Pro</h3>
+            <div class="price">
+              <span class="currency">₹</span>59<span class="per">/mo</span>
+            </div>
+            <ul class="features">
+              <li>24/7 unlimited access</li>
+              <li>Unlimited group classes</li>
+              <li>1 PT session / month</li>
+              <li>Nutrition guidance</li>
+              <li>Recovery zone access</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Join Pro</a>
+          </article>
+          <article class="price-card">
+            <h3>Elite</h3>
+            <div class="price">
+              <span class="currency">₹</span>99<span class="per">/mo</span>
+            </div>
+            <ul class="features">
+              <li>Everything in Pro</li>
+              <li>Weekly 1-on-1 coaching</li>
+              <li>Custom nutrition plan</li>
+              <li>InBody scans monthly</li>
+              <li>Guest passes included</li>
+            </ul>
+            <a href="#contact" class="btn btn-ghost">Join Elite</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Success Stories</span>
+          <h2>Real People. <span class="accent">Real Results.</span></h2>
+        </header>
+        <div class="testimonials-grid">
+          <article class="testimonial">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>
+              "Lost 38 lbs in 6 months. The coaches actually care — they texted
+              me when I missed a session. Game changer."
+            </p>
+            <footer>
+              <strong>Daniel K.</strong><span>Member since 2023</span>
+            </footer>
+          </article>
+          <article class="testimonial">
+            <div class="stars">★★★★★</div>
+            <p>
+              "Hit my first 300lb deadlift here. The community is unreal —
+              everyone's lifting each other up, literally."
+            </p>
+            <footer>
+              <strong>Priya S.</strong><span>Powerlifting program</span>
+            </footer>
+          </article>
+          <article class="testimonial">
+            <div class="stars">★★★★★</div>
+            <p>
+              "Best equipment I've trained on. The 24/7 access fits my crazy
+              schedule. Worth every dollar."
+            </p>
+            <footer><strong>Marcus T.</strong><span>Elite member</span></footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section dark-band" id="contact">
+      <div class="container grid-2 contact-grid">
+        <div>
+          <span class="eyebrow">Get In Touch</span>
+          <h2>Ready to <span class="accent">Start?</span></h2>
+          <p>
+            Send us a message and a team member will reach out within 24 hours
+            to book your free intro session.
+          </p>
+          <div class="info-card">
+            <div>
+              <strong>📍 Address</strong
+              ><span>2847 Iron Lane, Downtown District, NYC 10001</span>
+            </div>
+            <div><strong>📞 Phone</strong><span>+1 (555) 123-4567</span></div>
+            <div><strong>✉ Email</strong><span>hello@ironforge.gym</span></div>
+          </div>
+        </div>
+        <form
+          class="contact-form"
+          onsubmit="
+            event.preventDefault();
+            this.reset();
+          "
+        >
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              placeholder="Jane Doe"
+              required
+            />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="jane@email.com"
+              required
+            />
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input
+              id="phone"
+              name="phone"
+              type="tel"
+              placeholder="+1 555 000 0000"
+            />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Tell us about your goals..."
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a href="#top" class="logo">
+            <span class="logo-mark">IF</span>
+            <span class="logo-text">IRON<span>FORGE</span></span>
+          </a>
+          <p class="footer-tag">
+            Building stronger bodies and stronger minds since 2014.
+          </p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <ul class="footer-links">
+            <li>Mon–Fri: 24 Hours</li>
+            <li>Saturday: 6am–10pm</li>
+            <li>Sunday: 8am–8pm</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Follow</h4>
+          <ul class="socials footer-socials">
+            <li><a href="#" aria-label="Instagram">IG</a></li>
+            <li><a href="#" aria-label="Twitter">X</a></li>
+            <li><a href="#" aria-label="YouTube">YT</a></li>
+            <li><a href="#" aria-label="TikTok">TT</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <small>© 2026 IRONFORGE Gym. All rights reserved.</small>
+        <a href="#top" class="back-top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script>
+      // Select the checkbox and all nav links
+      const navToggle = document.getElementById("nav-toggle");
+      const navLinks = document.querySelectorAll(".nav ul li a");
+
+      // Close menu when a link is clicked
+      navLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          navToggle.checked = false;
+        });
+      });
+
+      // Close menu when scrolling
+      window.addEventListener("scroll", () => {
+        if (navToggle.checked) {
+          navToggle.checked = false;
+        }
+      });
+    </script>
+  </body>
+</html>
